@@ -1,0 +1,8 @@
+SANTORY TEC · SITE COMERCIAL
+
+1. Extraia todos os arquivos desta pasta mantendo-os juntos.
+2. Abra index.html em um navegador atualizado.
+3. Entre com o usuário e senha locais configurados no sistema.
+
+O site contém os módulos Clientes, Catálogo e Orçamentos. Os dados ficam no armazenamento local do navegador. Use os botões de importar/exportar backup JSON para transferir dados.
+A impressão de orçamento usa folha A4 e a opção Imprimir / PDF do navegador.
